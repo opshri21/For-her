@@ -1,13 +1,13 @@
 {
-  "name": "bloom-for-vidisha",
+  "name": "bloom-for-afeeza",
   "version": "1.0.0",
-  "description": "BLOOM — A Rose For Vidisha",
+  "description": "BLOOM — Happy Birthday & Merry Christmas, Afeeza",
   "main": "server.js",
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node --check server.js && node --check js/birthday-logic.js && node --check js/youtube-audio.js && node --check js/main.js",
-    "lint": "node --check server.js && node --check js/birthday-logic.js && node --check js/youtube-audio.js && node --check js/main.js"
+    "build": "node --check server.js && node --check api/webhook.js && node --check js/birthday-logic.js && node --check js/youtube-audio.js && node --check js/main.js && node scripts/build.mjs",
+    "lint": "node --check server.js && node --check api/webhook.js && node --check js/birthday-logic.js && node --check js/youtube-audio.js && node --check js/main.js"
   },
   "dependencies": {
     "express": "^4.21.2"

@@ -1,0 +1,5 @@
+Vidi/
+.playwright-cli/
+.aistudio/
+node_modules/
+public/
